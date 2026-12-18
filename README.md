@@ -140,9 +140,4 @@ The assignment explicitly asks for your own thoughts. Replace this section with 
 ## What I would improve next — personalize
 Suggested next steps: OCR for scanned PDFs, DOCX/Markdown support, streaming chat, hybrid retrieval + reranking, evaluation dashboard, user accounts, background ingestion, and deployment automation. Prioritize based on your own time and observations.
 
-## Before submitting
-- [ ] Run backend tests and include the actual result.
-- [ ] Test with at least two different documents and questions whose answers are present/absent.
-- [ ] Add genuine screenshots of your running application.
-- [ ] Replace the AI-assisted development and reflection sections with your own experience.
-- [ ] Add your GitHub repository URL and any deployment URL.
+
